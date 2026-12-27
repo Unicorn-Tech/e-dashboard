@@ -1,0 +1,84 @@
+{
+  "info": {
+    "_postman_id": "8caa919f-f6bb-4df8-978c-dc2fc05d34d6",
+    "name": "e-dashboard",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "35025740"
+  },
+  "item": [
+    {
+      "name": "products",
+      "item": [
+        {
+          "name": "product create",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"MacBook Pro\",\n    \"price\": 150000,\n    \"description\": \"Apple MacBook Pro M4\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/products",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "products"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "users",
+      "item": [
+        {
+          "name": "register API",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "$type": "{\"type\":\"\",\"format\":\"\",\"required\":false,\"deprecated\":false,\"default\":\"\",\"enum\":[],\"pattern\":\"\",\"minLength\":\"\",\"maxLength\":\"\",\"minItems\":\"\",\"maxItems\":\"\",\"minimum\":\"\",\"maximum\":\"\",\"uniqueItems\":false}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"name\": \"Priyansh Kale\",\n    \"email\":\"priyanshkale@gmail.com\",\n    \"password\":\"testpassword\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/register",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "register"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

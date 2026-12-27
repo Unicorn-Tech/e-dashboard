@@ -1,9 +1,0 @@
-[{
-  "_id": {
-    "$oid": "6b2e3205dc21cdfacfd43e07"
-  },
-  "name": "u10",
-  "price": "100",
-  "brand": "Samsung",
-  "categorey": "Mobile"
-}]
